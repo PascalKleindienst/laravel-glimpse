@@ -14,7 +14,7 @@ return new class extends Migration
             $table->id();
             $table->string('period');
             $table->date('date')->index(); // cannot use null here as this interfers with the unique index!
-            $table->unsignedTinyInteger('hour')->default(-1);
+            $table->tinyInteger('hour')->default(-1);
 
             // What are we measuring? e.g. 'visitors', 'page_views',
             // 'sessions', 'bounce_rate', 'avg_duration'.

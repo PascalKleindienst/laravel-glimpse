@@ -38,7 +38,7 @@
         "illuminate/view": "^12.0|^13.0",
         "livewire/livewire": "^3.6.4|^4.0",
         "nesbot/carbon": "^2.67|^3.0",
-        "symfony/console": "^6.0|^7.0"
+        "symfony/console": "^6.0|^7.0|^8.0"
     },
     "require-dev": {
         "driftingly/rector-laravel": "^2.1",
